@@ -1,0 +1,6 @@
+﻿Configuration,Run_1,Run_2,Run_3,Moyenne
+local[1] + CSV,39.25,43.85,46.38,43.16
+local[*] + CSV,9.48,9.04,8.98,9.17
+local[*] + Parquet,2.35,0.82,0.89,1.35
+Parquet + Cache,3.13,1.72,1.14,1.99
+Parquet + Partitioning,1.44,0.5,0.43,0.79
